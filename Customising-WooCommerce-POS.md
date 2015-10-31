@@ -6,7 +6,9 @@ WooCommerce POS is a single page javascript web application using [Backbone](htt
 
 ## A maintainable approach to customising WooCommerce POS
 
-Customising the core WooCommerce POS is *not* recommended. A better approach is enqueue your own javascript file which customises the main POS application before it starts. A customisation may look like the following: 
+Customising the core WooCommerce POS is *not* recommended. A better approach is enqueue your own javascript file which customises the main POS application before it starts. The Pro plugin works in this manner - it adds functionality to the core plugin. By keeping your customisations separate you are free to update the core files when new features are added.
+
+A customisation may look like the following: 
 
 1. Filter the WooCommerce POS menu params to add a new item
 2. Enqueue your javascript file
