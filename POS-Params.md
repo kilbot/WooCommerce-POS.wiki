@@ -8,22 +8,6 @@ Immediately on start up, the POS application makes a request to the server for i
 
 Using the `woocommerce_pos_params` filter you can customise the params before they are used to set up the POS application. Below are two examples of how to filter the POS params.
 
-### Adding a menu item
-
-```php
-function my_custom_pos_menu_item($params){
-    $menu = $params['menu'];
-    array_push($menu, array(
-        'id'     => 'my-custom-page',  // any unique id 
-        'label'  => 'My Custom Page',  // menu 
-        'href'   => '#my-custom-page'  // routing trigger
-    ));
-    $params['menu'] = $menu;
-    return $params;
-}
-add_filter('woocommerce_pos_params', 'my_custom_pos_menu_item');
-```
-
 ### Adding a new products tab
 ```php
 function my_custom_pos_products_tab($params){
@@ -34,4 +18,18 @@ function my_custom_pos_products_tab($params){
     return $params;
 }
 add_filter('woocommerce_pos_params', 'my_custom_pos_products_tab');
+```
+
+### Adding a menu item
+
+```php
+function my_custom_pos_menu_item($menu){
+    array_push($menu, array(
+        'id'     => 'my-custom-page',  // any unique id 
+        'label'  => 'My Custom Page',  // menu 
+        'href'   => '#my-custom-page'  // routing trigger
+    ));
+    return $menu;
+}
+add_filter('woocommerce_pos_menu', 'my_custom_pos_menu_item');
 ```
