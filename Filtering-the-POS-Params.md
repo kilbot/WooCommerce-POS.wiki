@@ -27,15 +27,10 @@ add_filter('woocommerce_pos_params', 'my_custom_pos_menu_item');
 ### Adding a new products tab
 ```php
 function my_custom_pos_products_tab($params){
-    $tabs = $params['tabs'];
-    unset($tabs['featured']);
-    array_push($tabs, array(
-        'featured' => array(
-            'label' => 'Posters',  // tab text
-            'id' => 'cat:posters'  // product filter, see http://woopos.com.au/docs/products/product-searching-filtering/
-        ),
-    ));
-    $params['tabs'] = $tabs;
+    $params['tabs']['posters'] = array(
+        'label' => 'Posters',  // tab text
+        'id' => 'cat:posters'  // product filter, see http://woopos.com.au/docs/products/product-searching-filtering/
+    );
     return $params;
 }
 add_filter('woocommerce_pos_params', 'my_custom_pos_products_tab');
