@@ -6,7 +6,7 @@ Immediately on start up, the POS application makes a request to the server for i
 
 ## Filtering the POS Params
 
-Using the `woocommerce_pos_params` filter you can customise the params before they are used to set up the POS application. Below are two examples of how to filter the POS params.
+Using the [`woocommerce_pos_params`](https://github.com/kilbot/WooCommerce-POS/blob/master/includes/class-wc-pos-params.php) filter you can customise the params before they are used to set up the POS application. Below are two examples of how to filter the POS params.
 
 ### Adding a new products tab
 ```php
