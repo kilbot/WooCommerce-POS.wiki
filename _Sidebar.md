@@ -2,3 +2,4 @@
 * [Customising the POS](https://github.com/kilbot/WooCommerce-POS/wiki/Customising-WooCommerce-POS)
  * [POS Params](https://github.com/kilbot/WooCommerce-POS/wiki/POS-Params) 
  * [Custom Javascript](https://github.com/kilbot/WooCommerce-POS/wiki/Custom-Javascript) 
+ * [Application Router](https://github.com/kilbot/WooCommerce-POS/wiki/Application-Router) 
