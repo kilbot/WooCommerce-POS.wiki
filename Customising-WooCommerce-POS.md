@@ -12,5 +12,4 @@ A customisation may look like the following:
 
 1. [Filter the WooCommerce POS menu params to add a new item](https://github.com/kilbot/WooCommerce-POS/wiki/POS-Params#filtering-the-pos-params)
 2. [Enqueue your javascript file](https://github.com/kilbot/WooCommerce-POS/wiki/Custom-Javascript)
-3. Add your new page to the Application Router
-4. Print 'Hello World' on a new page
+3. [Add your new page to the Application Router](https://github.com/kilbot/WooCommerce-POS/wiki/Application-Router)
