@@ -3,6 +3,7 @@ Now that you have added a new menu item using [POS Params](https://github.com/ki
 WooCommerce POS uses [Backbone Marionette](http://marionettejs.com/) to provide a framework for routing and rendering views. If you are not familiar with Marionette you should read the docs on [AppRouter](http://marionettejs.com/docs/marionette.approuter.html) and [ItemView](http://marionettejs.com/docs/marionette.itemview.html) which will be used below. Note that both the POS application and Marionette framework are available as global variables.
 
 ```js
+// my-custom-pos-page.js
 (function(app, Marionette){
 
   // create a new Marionette View
