@@ -37,12 +37,12 @@ add_filter('woocommerce_pos_menu', 'my_custom_pos_menu_item');
 ### Removing a menu item
 
 ```php
-function my_custom_pos_menu_item($menu){
+function my_custom_pos_menu($menu){
     foreach($menu as $key => $item){
         if($item['id'] == 'coupons')
             array_splice($menu, $key, 1);
     }
     return $menu;
 }
-add_filter('woocommerce_pos_menu', 'my_custom_pos_menu_item');
+add_filter('woocommerce_pos_menu', 'my_custom_pos_menu');
 ```
