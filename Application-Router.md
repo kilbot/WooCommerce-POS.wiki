@@ -4,6 +4,7 @@ WooCommerce POS uses [Backbone Marionette](http://marionettejs.com/) to provide 
 
 ```js
 // my-custom-pos-page.js
+
 (function(app, Marionette){
 
   // create a new Marionette View
