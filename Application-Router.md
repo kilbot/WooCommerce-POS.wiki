@@ -35,3 +35,4 @@ WooCommerce POS uses [Backbone Marionette](http://marionettejs.com/) to provide 
 }(POS, Marionette));
 ```
 
+This simple examples renders 'Hello World' to the main application region. Obviously routes (controllers) and views can be _a lot_ more complicated. For more details examples you should review the [WooCommerce POS source code](https://github.com/kilbot/WooCommerce-POS/).
