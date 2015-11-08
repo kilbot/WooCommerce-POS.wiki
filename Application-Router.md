@@ -2,19 +2,17 @@ Now that you have added a new menu item using [POS Params](https://github.com/ki
 
 WooCommerce POS uses [Backbone Marionette](http://marionettejs.com/) to provide a framework for routing and rendering views. If you are not familiar with Marionette you should read the docs on [AppRouter](http://marionettejs.com/docs/marionette.approuter.html) and [ItemView](http://marionettejs.com/docs/marionette.itemview.html) which will be used below.
 
-1. create a new Marionette View
-2. create a new application Route (Controller)
-3. add the route to the application Router
-
 ```js
 (function(app, Marionette){
 
+  // create a new Marionette View
   var View = Marionette.ItemView.extend({
     template: function(){
       return 'Hello World!';
     }
   });
 
+  // create a new application Route (Controller)
   var CustomRoute = app.Route.extend({
     render: function(){
       var container = app.layout.getRegion('main');
@@ -23,6 +21,7 @@ WooCommerce POS uses [Backbone Marionette](http://marionettejs.com/) to provide 
     }
   });
 
+  // add the route to the application Router
   var CustomRouter = app.Router.extend({
     routes: {
       'my-custom-page' : function(){
